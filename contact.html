@@ -7,337 +7,36 @@
     <title>Contact Me</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            background-color: rgb(2, 13, 51);
-            color: white;
-            font-family: 'Poppins', sans-serif;
-        }
-
-        nav {
-            display: flex;
-            justify-content: space-around;
-            align-items: center;
-            width: 100%;
-            height: 60px;
-            background-color: rgb(24, 17, 233);
-        }
-
-        nav .right {
-            margin-right: -100px;
-        }
-
-        nav ul {
-            display: flex;
-            justify-content: center;
-        }
-
-        nav ul li {
-            list-style: none;
-            margin: 0 23px;
-        }
-
-        nav ul li a {
-            text-decoration: none;
-            color: white;
-        }
-
-        nav ul li a:hover {
-            color: rgb(200, 228, 251);
-            font-size: 1.06rem;
-        }
-
-        nav ul li a.active {
-            color: #e8ebee;
-            border-bottom: 3px solid #dde7f0;
-            padding-bottom: 20px;
-        }
-
-        .left {
-            font-size: 1.5rem;
-        }
-
-        .left a {
-            text-decoration: none;
-            color: white;
-        }
-
-        .left a:hover {
-            color: rgb(200, 228, 251);
-            font-size: 1.7rem;
-        }
-
-        nav ul li a.active {
-            color: #e8ebee;
-            border-bottom: 3px solid #dde7f0;
-            padding-bottom: 20px;
-        }
-
-        .pic {
-            display: flex;
-            align-items: center;
-            margin: 0 -160px;
-        }
-
-        .navpic {
-            width: 40px;
-            height: 40px;
-            object-fit: cover;
-            border-radius: 50%;
-            border: 2px solid #fff;
-            cursor: pointer;
-            transition: transform 0.3s ease;
-            margin-top: 17px;
-            margin-left: -11px;
-        }
-
-        footer {
-            background-color: #0a0a20;
-        }
-
-        .footer {
-            display: flex;
-            color: rgb(250, 247, 247);
-            padding: 23px 122px;
-            justify-content: space-evenly;
-        }
-
-        .footer ul {
-            list-style: none;
-        }
-        .footer-third a{
-           text-decoration: none;
-        }
-        .footer-second a{
-            text-decoration: none;
-        }
-        .footer-fourth a{
-            text-decoration: none;
-        }
-
-        .footer>div {
-            width: 223px;
-        }
-
-        .footer-rights {
-            text-align: center;
-            color: grey;
-            padding: 12px 0;
-        }
-
-        .links a {
-            color: white;
-            font-size: .9rem;
-            margin: 0 10px;
-            transition: color 0.3s ease;
-            position: relative;
-            margin-top: 15px;
-            transform: translateY(8px);
-        }
-
-        .links a:hover {
-            color: #007bff;
-        }
-
-        .footer-link {
-            margin-bottom: 10px;
-        }
-
-        .contact {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 60px 20px;
-        }
-
-        .contactheader {
-            text-align: center;
-            margin-bottom: 50px;
-        }
-
-        .contactheader h1 {
-            font-size: 2.5rem;
-            font-weight: 600;
-            color: #665c5c;
-        }
-
-        .contactC {
-            display: flex;
-            justify-content: space-between;
-            gap: 60px;
-        }
-
-        .contactinfo {
-            flex: 1;
-        }
-
-        .contactinfo h2 {
-            font-size: 1.4rem;
-            font-weight: 600;
-            margin-bottom: 20px;
-            color: #665c5c;
-        }
-
-        .info-block {
-            margin-bottom: 25px;
-        }
-
-        .info-block h3 {
-            font-size: 1rem;
-            font-weight: 600;
-            color: #665c5c;
-            margin-bottom: 5px;
-        }
-
-        .info-block p {
-            font-size: 0.92rem;
-            color: #555555;
-            line-height: 1.5;
-        }
-
-        .info-block a {
-            color: #007bff;
-            text-decoration: none;
-        }
-
-        .info-block a:hover {
-            text-decoration: underline;
-        }
-        .contactwrapper {
-            flex: 1;
-            background: #ffffff;
-            padding: 40px;
-            border-radius: 8px;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
-        }
-
-        .formnote {
-            font-size: 0.85rem;
-            color: #666666;
-            margin-bottom: 25px;
-        }
-
-        .form-group {
-            margin-bottom: 20px;
-        }
-
-        .form-group label {
-            display: block;
-            font-size: 0.85rem;
-            font-weight: 500;
-            color: #333333;
-            margin-bottom: 8px;
-        }
-
-        .form-group input,
-        .form-group select,
-        .form-group textarea {
-            width: 100%;
-            padding: 12px 15px;
-            border: 1px solid #dcdcdc;
-            border-radius: 4px;
-            font-size: 0.95rem;
-            background-color: #fff;
-            color: #333;
-            outline: none;
-            transition: border-color 0.3s ease;
-        }
-
-        .form-group input:focus,
-        .form-group select:focus,
-        .form-group textarea:focus {
-            border-color: #007bff;
-        }
-
-        .form-checkbox {
-            display: flex;
-            align-items: flex-start;
-            gap: 10px;
-            margin-bottom: 25px;
-            font-size: 0.85rem;
-            color: #555555;
-        }
-
-        .form-checkbox input {
-            margin-top: 3px;
-        }
-
-        .form-checkbox a {
-            color: #007bff;
-            text-decoration: none;
-        }
-
-        .submit-btn {
-            width: 100%;
-            background-color: #007bff;
-            color: white;
-            padding: 14px;
-            border: none;
-            border-radius: 4px;
-            font-size: 0.95rem;
-            font-weight: 600;
-            cursor: pointer;
-            transition: background 0.3s ease;
-        }
-
-        .submit-btn:hover {
-            background-color: #0056b3;
-        }
-
-        @media screen and (max-width: 900px) {
-             nav {
-                flex-direction: column;
-                height: auto;
-                padding: 15px 0;
-                gap: 10px;
-            }
-
-            nav .right {
-                margin-right: 0;
-            }
-
-            nav ul {
-                flex-wrap: wrap;
-                gap: 10px;
-                justify-content: center;
-            }
-
-            nav ul li {
-                margin: 0 10px;
-            }
-
-            .pic {
-                margin: 0;
-                justify-content: center;
-            }
-            .contactC {
-                flex-direction: column;
-                gap: 40px;
-            }
-             .footer {
-                flex-direction: column;
-                padding: 20px;
-                text-align: center;
-                gap: 25px;
-            }
-
-            .footer>div {
-                width: 100%;
-            }
-
-            .project-page {
-                padding: 20px 10px;
-            }
-
-            .firstSection {
-                padding: 30px 15px;
-            }
-        }
-    </style>
+:root{--bg:#08111f;--panel:#101d30;--panel2:#14243a;--ink:#eef4ff;--muted:#a4b1c2;--line:rgba(190,210,235,.14);--accent:#65ddc2;--accent2:#9bb8ff;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 80% 0%,rgba(57,128,151,.16),transparent 34%),var(--bg);color:var(--ink);font-family:'Segoe UI',Arial,sans-serif;line-height:1.65}a{color:inherit}header nav{position:sticky;top:0;z-index:20;min-height:76px;padding:12px max(24px,calc((100vw - var(--max))/2));display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid var(--line);background:rgba(8,17,31,.91);backdrop-filter:blur(14px)}nav .left{font-size:1.05rem;font-weight:700;letter-spacing:-.03em}nav .left a{color:var(--ink);text-decoration:none}nav .right{margin:0}nav ul{display:flex;align-items:center;gap:27px;margin:0;padding:0;list-style:none}nav ul li{margin:0}nav ul li a{color:var(--muted);text-decoration:none;font-size:.9rem;transition:color .2s}nav ul li a:hover,nav ul li a.active{color:var(--accent)}nav ul li a.active{border:0;padding:0}.pic{margin:0;display:flex;align-items:center}.pic a{display:flex}.navpic{width:42px;height:42px;margin:0;border:2px solid var(--accent);border-radius:50%;object-fit:cover;transition:transform .2s}.navpic:hover{transform:scale(1.06)}main{min-height:65vh}footer{border-top:1px solid var(--line);background:#060c16}.footer{max-width:var(--max);margin:auto;padding:38px 24px 30px;display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:25px;color:var(--ink)}.footer>div{width:auto}.footer h3{margin:0;font-size:1rem}.footer ul{margin:0;padding:0;list-style:none}.footer li{margin:0 0 8px}.footer a{color:var(--muted);text-decoration:none;font-size:.88rem;transition:color .2s}.footer a:hover,.links a:hover{color:var(--accent)}.footer-link{margin:0 0 6px}.links{display:flex;gap:15px}.links a{color:var(--muted);font-size:1rem}.footer-rights{padding:14px 20px;border-top:1px solid var(--line);color:#8290a3;text-align:center;font-size:.8rem}
+/* Home */
+.firstSection{max-width:var(--max);min-height:560px;margin:30px auto 20px;padding:70px 24px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:45px}.leftSection{font-size:clamp(2.8rem,5.6vw,4.8rem);font-weight:750;line-height:1.1;letter-spacing:-.055em}.leftSection>div:not(.buttons){color:var(--muted);font-size:clamp(1.2rem,2.3vw,1.7rem);font-weight:450;letter-spacing:-.02em}.P{color:var(--accent)}#element{color:var(--accent2)}.leftSection .buttons{display:flex;flex-wrap:wrap;gap:12px;padding-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;margin:0;padding:12px 18px;border:1px solid var(--line);border-radius:9px;background:var(--accent);color:#061610;font-size:.92rem;font-weight:700;text-decoration:none;transition:.2s}.btn:nth-child(2){background:transparent;color:var(--ink)}.btn:hover{transform:translateY(-2px);border-color:var(--accent);background:#9cf0dc;color:#061610}.rightSection{position:relative;display:grid;place-items:center}.rightSection:before{content:'';position:absolute;width:85%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(101,221,194,.2),rgba(120,113,205,.11) 52%,transparent 72%)}.rightSection img{position:relative;display:block;width:min(100%,470px);max-height:440px;object-fit:contain;filter:drop-shadow(0 25px 45px rgba(0,0,0,.3))}main>hr{max-width:var(--max);margin:20px auto 70px;border:0;border-top:1px solid var(--line)}.secondSection{max-width:var(--max);margin:0 auto 90px;padding:0 24px}.text-grey{color:var(--accent);font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}.secondSection h1{margin:8px 0;font-size:clamp(2rem,4vw,2.8rem);letter-spacing:-.04em}.secondSection .box{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}.secondSection .vertical{min-width:0;padding:24px 20px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,var(--panel2),var(--panel));transition:transform .2s,border-color .2s}.secondSection .vertical:hover{transform:translateY(-4px);border-color:rgba(101,221,194,.5)}.image-top{width:40px;height:40px;object-fit:contain;margin-bottom:15px}.vertical-text{font-size:1.05rem;font-weight:700}.vertical-desc{margin-top:8px;color:var(--muted);font-size:.86rem;line-height:1.65}
+/* About */
+.about-page .firstSection{margin:55px auto 30px}.about-page .leftSection img{width:min(100%,330px);height:330px;object-fit:cover;border-radius:22px;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.3)}.about-page .rightSection h1{margin:0 0 16px;font-size:clamp(2.5rem,5vw,4rem);letter-spacing:-.05em}.about-page .rightSection p,.career p{color:var(--muted);font-size:1rem;line-height:1.85}.about-skill{max-width:var(--max);margin:45px auto 100px;padding:0 24px}.skills{display:flex;flex-wrap:wrap;gap:11px;margin-bottom:52px}.skill{padding:9px 15px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);font-size:.88rem;transition:.2s}.skill:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}.career{padding:30px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,var(--panel2),var(--panel))}.career h2{margin:0 0 12px;font-size:1.8rem;letter-spacing:-.035em}
+/* Projects */
+.projectA{max-width:var(--max);margin:auto;padding:52px 24px 90px}.projectA .firstSection,.projectA .secondSection{max-width:none;margin:0 0 24px;padding:36px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,var(--panel2),var(--panel))}.profile-img{width:110px;height:110px;object-fit:cover;border:2px solid var(--accent);border-radius:50%}.profileinfo h1{margin:0 0 10px;font-size:2.2rem;letter-spacing:-.04em}.profileinfo p,.sectionheader p{max-width:680px;margin:0 auto 20px;color:var(--muted);line-height:1.75}.projectA .btn{background:transparent;color:var(--accent)}.sectionheader{text-align:center;margin-bottom:32px}.sectionheader h2{margin:0 0 9px;font-size:2rem;letter-spacing:-.04em}.projectsgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:0}.project{padding:14px;border:1px solid var(--line);border-radius:14px;background:#0b1422;transition:transform .2s,border-color .2s}.project:hover{transform:translateY(-4px);border-color:rgba(101,221,194,.48)}.project img{width:100%;height:175px;margin:0 0 15px;border-radius:9px;object-fit:cover}.project h3{margin:0 0 7px;font-size:1.1rem}.project p{margin:0;color:var(--muted);font-size:.87rem;line-height:1.7}
+/* Contact */
+.contact{max-width:var(--max);margin:auto;padding:65px 24px 90px}.contactheader{margin-bottom:36px;text-align:left}.contactheader h1{font-size:clamp(2.5rem,5vw,4rem);letter-spacing:-.05em}.contactC{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;align-items:start}.contactinfo,.contactwrapper{padding:28px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,var(--panel2),var(--panel))}.contactinfo h2{margin:0 0 19px;font-size:1.3rem}.info-block{margin:0 0 21px}.info-block h3{margin:0 0 4px;color:var(--ink);font-size:.95rem}.info-block p{margin:0;color:var(--muted);font-size:.88rem;line-height:1.65}.info-block a{color:var(--accent);text-decoration:none}.info-block a:hover{text-decoration:underline}.contactwrapper{background:var(--panel)}.formnote{margin:0 0 20px;color:var(--muted);font-size:.85rem}.form-group{margin-bottom:16px}.form-group label{display:block;margin-bottom:6px;color:#dce5f0;font-size:.85rem}.form-group input,.form-group select,.form-group textarea{width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:8px;background:#0a1422;color:var(--ink);font:inherit;font-size:.9rem;outline:none;transition:border-color .2s,box-shadow .2s}.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(101,221,194,.12)}.form-group textarea{resize:vertical}.form-checkbox{display:flex;align-items:flex-start;gap:9px;margin:0 0 20px;color:var(--muted);font-size:.82rem}.form-checkbox input{margin-top:5px;accent-color:var(--accent)}.form-checkbox a{color:var(--accent)}.submit-btn{width:100%;padding:13px;border:0;border-radius:8px;background:var(--accent);color:#061610;font-size:.92rem;font-weight:700;cursor:pointer;transition:transform .2s,background .2s}.submit-btn:hover{transform:translateY(-2px);background:#9cf0dc}
+@media(max-width:900px){.secondSection .box{grid-template-columns:repeat(2,1fr)}.projectsgrid{grid-template-columns:repeat(2,1fr)}.project:last-child{grid-column:span 2}.contactC{grid-template-columns:1fr 1fr}.footer{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){header nav{padding:12px 18px;flex-wrap:wrap;justify-content:center;gap:10px}.left{width:100%;text-align:center}.right{order:3;width:100%}nav ul{justify-content:center;gap:20px}nav ul li a{font-size:.83rem}.pic{display:none}.firstSection{grid-template-columns:1fr;gap:25px;margin:10px auto;padding:44px 20px;text-align:center}.leftSection{font-size:clamp(2.7rem,12vw,3.6rem)}.leftSection .buttons{justify-content:center}.rightSection{grid-row:1}.rightSection img{width:min(78%,340px)}main>hr{margin:15px 20px 50px}.secondSection{margin-bottom:65px;padding:0 20px}.secondSection .vertical{padding:19px 16px}.about-page .firstSection{margin:25px auto 10px}.about-page .leftSection img{width:230px;height:230px}.about-skill{margin:30px auto 65px;padding:0 20px}.career{padding:23px}.projectA{padding:30px 18px 60px}.projectA .firstSection,.projectA .secondSection{padding:24px 18px}.projectsgrid{grid-template-columns:1fr}.project:last-child{grid-column:auto}.project img{height:190px}.contact{padding:40px 18px 60px}.contactC{grid-template-columns:1fr}.contactinfo,.contactwrapper{padding:22px}.footer{padding:28px 20px;gap:20px}.footer-rights{font-size:.76rem}}
+@media(max-width:400px){nav ul{gap:13px}.secondSection .box{grid-template-columns:1fr}.footer{grid-template-columns:1fr;text-align:center}.links{justify-content:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+/* Smooth entrance animation on page load */
+@keyframes slideReveal{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes slideFromLeft{from{opacity:0;transform:translateX(-28px)}to{opacity:1;transform:translateX(0)}}
+@keyframes slideFromRight{from{opacity:0;transform:translateX(28px)}to{opacity:1;transform:translateX(0)}}
+header nav>*{animation:slideReveal .65s cubic-bezier(.2,.7,.25,1) both}
+header nav>*:nth-child(2){animation-delay:.08s}header nav>*:nth-child(3){animation-delay:.16s}
+main>section,main>hr,main>.contactheader,main>.contactC{animation:slideReveal .72s cubic-bezier(.2,.7,.25,1) both}
+main>section:nth-of-type(2){animation-delay:.12s}main>section:nth-of-type(3){animation-delay:.22s}
+.leftSection{animation:slideFromLeft .8s cubic-bezier(.2,.7,.25,1) .12s both}
+.rightSection{animation:slideFromRight .8s cubic-bezier(.2,.7,.25,1) .2s both}
+.vertical,.project,.skill,.about-point,.info-block{animation:slideReveal .62s cubic-bezier(.2,.7,.25,1) both}
+.vertical:nth-child(2),.project:nth-child(2),.skill:nth-child(2){animation-delay:.08s}
+.vertical:nth-child(3),.project:nth-child(3),.skill:nth-child(3){animation-delay:.16s}
+.vertical:nth-child(4),.skill:nth-child(4){animation-delay:.24s}
+@media(prefers-reduced-motion:reduce){header nav>*,main>section,main>hr,main>.contactheader,main>.contactC,.leftSection,.rightSection,.vertical,.project,.skill,.about-point,.info-block{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
 
 </head>
 
@@ -348,14 +47,14 @@
 
             <div class="right">
                 <ul>
-                    <li><a href="about.html">About Me</a></li>
+                    <li><a href="index.html">Home</a></li><li><a href="about.html">About Me</a></li>
                     <li><a href="project.html">Projects</a></li>
                     <li><a href="contact.html" class="active">Contact Us</a></li>
                 </ul>
             </div>
 
             <div class="pic">
-                <a href="me.png" target="_blank">
+                <a href="me.png" target="_blank" rel="noopener noreferrer">
                     <img src="me.png" alt="Puskar" class="navpic">
                 </a>
 
@@ -406,61 +105,55 @@
             
             <div class="contactwrapper">
                 <p class="formnote">Please note: all fields are required.</p>
-                <form class="contactform">
-                    
-                    <div class="form-group">
-                        <label>Company Name:</label>
-                        <input type="text" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label>Company Email</label>
-                        <input type="email" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label>Job Title:</label>
-                        <input type="text" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label>Country:</label>
-                        <select required>
-                            <option value="">Select:</option>
-                            <option value="usa">United States</option>
-                            <option value="india">India</option>
-                            <option value="germany">Germany</option>
-                            <option value="germany">China</option>
-                            <option value="germany">USA</option>
-                            <option value="germany">Japan</option>
-                            <option value="germany">australia</option>
-                        </select>
-                    </div>
-
-                    <div class="form-group">
-                        <label>Business Type:</label>
-                        <select required>
-                            <option value="">Select:</option>
-                            <option value="agency">Freelancer</option>
-                            <option value="advertiser">Advertiser</option>
-                            <option value="publisher">Publisher</option>
-                            <option value="publisher">Marketing</option>
-                        </select>
-                    </div>
-
-                    <div class="form-group">
-                        <label>Comments</label>
-                        <textarea rows="4" required></textarea>
-                    </div>
-
-                    <div class="form-checkbox">
-                        <input type="checkbox" id="privacy" required>
-                        <label for="privacy">I agree to let Puskar contact me back regarding this message.
-                            <a href="#">privacy policy</a>.</label>
-                    </div>
-
-                    <button type="submit" class="submit-btn">SEND MESSAGE</button>
-                </form>
+                <form class="contactform" action="https://formsubmit.co/swapagayen@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="New portfolio contact request">
+    <input type="hidden" name="_template" value="table">
+    <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
+    <div class="form-group">
+        <label for="company-name">Company Name:</label>
+        <input id="company-name" name="company_name" type="text" autocomplete="organization" maxlength="120" required>
+    </div>
+    <div class="form-group">
+        <label for="company-email">Company Email:</label>
+        <input id="company-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+    </div>
+    <div class="form-group">
+        <label for="job-title">Job Title:</label>
+        <input id="job-title" name="job_title" type="text" maxlength="120" required>
+    </div>
+    <div class="form-group">
+        <label for="country">Country:</label>
+        <select id="country" name="country" required>
+            <option value="">Select:</option>
+            <option value="United States">United States</option>
+            <option value="India">India</option>
+            <option value="Germany">Germany</option>
+            <option value="China">China</option>
+            <option value="Japan">Japan</option>
+            <option value="Australia">Australia</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="business-type">Business Type:</label>
+        <select id="business-type" name="business_type" required>
+            <option value="">Select:</option>
+            <option value="Freelancer">Freelancer</option>
+            <option value="Advertiser">Advertiser</option>
+            <option value="Publisher">Publisher</option>
+            <option value="Marketing">Marketing</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="comments">Comments:</label>
+        <textarea id="comments" name="message" rows="4" maxlength="3000" required></textarea>
+    </div>
+    <div class="form-checkbox">
+        <input type="checkbox" id="privacy" name="contact_consent" value="Agreed" required>
+        <label for="privacy">I agree to let Puskar contact me back regarding this message.
+            <a href="#">privacy policy</a>.</label>
+    </div>
+    <button type="submit" class="submit-btn">SEND MESSAGE</button>
+</form>
             </div>
         </div>
     </main>
@@ -474,7 +167,7 @@
             </div>
             <div class="footer-second">
                 <ul>
-                    <li><a href="about.html">About Me</a></li>
+                    <li><a href="index.html">Home</a></li><li><a href="about.html">About Me</a></li>
                     <li><a href="project.html">Projects</a></li>
                     <li><a href="contact.html">Contact Us</a></li>
                 </ul>
@@ -493,16 +186,16 @@
                     <li class="footer-link"><a href="#">Follows Us</a></li>
                 </ul>
                 <div class="links">
-                    <a href="https://www.facebook.com/share/1FRaZRv61a/" target="_blank">
+                    <a href="https://www.facebook.com/share/1FRaZRv61a/" target="_blank" rel="noopener noreferrer">
                         <i class="fa-brands fa-facebook"></i>
                     </a>
-                    <a href="https://www.instagram.com/itz_puskar__?srtk=MWVjeDcyYWU5dWdpcg==" target="_blank">
+                    <a href="https://www.instagram.com/itz_puskar__?srtk=MWVjeDcyYWU5dWdpcg==" target="_blank" rel="noopener noreferrer">
                         <i class="fa-brands fa-instagram"></i>
                     </a>
-                    <a href="https://github.com/puskargayen797" target="_blank">
+                    <a href="https://github.com/Puskar-Gayen" target="_blank" rel="noopener noreferrer">
                         <i class="fa-brands fa-github"></i>
                     </a>
-                    <a href="https://wa.me/916290733877" target="_blank">
+                    <a href="https://wa.me/916290733877" target="_blank" rel="noopener noreferrer">
                         <i class="fa-brands fa-whatsapp"></i>
                     </a>
                 </div>
@@ -519,3 +212,5 @@
 </body>
 
 </html>
+
+
